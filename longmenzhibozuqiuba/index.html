@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龙门直播足球_龙门直播足球在线赛事_足球直播高清观看平台</title>
+<meta name="description" content="龙门直播足球专注于高清足球赛事直播与赛前解析，提供五大联赛、杯赛与国家队比赛的多视角观看、赛程资讯和战术解读，打造稳定流畅的足球观赛平台。">
+<meta name="keywords" content="龙门直播足球,足球直播,高清赛事直播,足球赛事解析">
+<meta name="author" content="龙门直播足球">
+<link rel="canonical" href="https://www.longmen-football.example.com/">
+<meta property="og:title" content="龙门直播足球_龙门直播足球在线赛事_足球直播高清观看平台">
+<meta property="og:description" content="龙门直播足球提供高清足球赛事直播、赛程资讯与战术解析，多视角稳定观看体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0e5f6e;
+  --brand-2:#12a4a8;
+  --brand-dark:#083d47;
+  --accent:#f2a33a;
+  --ink:#1c2a30;
+  --ink-soft:#4a5c63;
+  --line:#d7e3e6;
+  --bg:#f4f9fa;
+  --card:#ffffff;
+  --shadow:0 10px 28px rgba(8,61,71,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);}
+ul{padding-left:1.1em;}
+h1,h2,h3{line-height:1.35;color:var(--brand-dark);}
+h2{font-size:1.6rem;margin:0 0 .6em;}
+h3{font-size:1.15rem;margin:0 0 .5em;}
+p{margin:.4em 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* 顶部提示条 */
+.topbar{background:var(--brand-dark);color:#cfeaee;font-size:.82rem;}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap;}
+.topbar span{display:inline-flex;align-items:center;gap:.35em;}
+.dot{width:7px;height:7px;border-radius:50%;background:#4ee0a0;display:inline-block;animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.02em;}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:var(--shadow);}
+.nav-links{display:flex;gap:.35rem;align-items:center;list-style:none;margin:0;padding:0;}
+.nav-links a{display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e6f4f6;color:var(--brand-dark);outline:none;}
+.nav-links a.active{color:var(--brand-dark);font-weight:700;background:#dff1f3;}
+.nav-right{display:flex;align-items:center;gap:.6rem;}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;}
+.search-box input{border:0;padding:.45rem .6rem;font-size:.9rem;width:150px;outline:none;color:var(--ink);background:transparent;}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:.45rem .8rem;cursor:pointer;font-size:.88rem;}
+.search-box button:hover{background:var(--brand-2);}
+.burger{display:none;background:#e6f4f6;border:1px solid var(--line);border-radius:10px;font-size:1.25rem;color:var(--brand-dark);width:42px;height:40px;cursor:pointer;}
+
+/* 英雄区 */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#083d47 0%,#0e5f6e 55%,#12a4a8 100%);}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 20%,rgba(242,163,58,.28),transparent 55%);}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:3.2rem 0 3.5rem;}
+.hero h1{color:#fff;font-size:clamp(1.7rem,3.4vw,2.6rem);margin:.2em 0 .5em;}
+.hero p{color:#d8eef1;font-size:1.02rem;max-width:34em;}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:.28em .85em;border-radius:999px;font-size:.8rem;letter-spacing:.08em;color:#fff;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;}
+.btn-primary{background:var(--accent);color:#3a2403;}
+.btn-primary:hover{background:#ffb955;transform:translateY(-2px);color:#3a2403;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.7em;}
+.hero-card ul{list-style:none;padding:0;margin:0;}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;color:#e2f3f5;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.22);}
+.hero-card li:last-child{border-bottom:0;}
+.hero-card .tag{color:var(--accent);font-weight:700;}
+
+/* 通用板块 */
+section.block{padding:3.2rem 0;}
+section.block.alt{background:#fff;}
+.sec-head{max-width:48em;margin-bottom:1.8rem;}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;}
+.sec-head p{color:var(--ink-soft);}
+.eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.16em;}
+
+/* Grid 卡片 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 8px rgba(8,61,71,.05);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcdde1;}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.05rem 1.15rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{font-size:1.05rem;margin-bottom:.4em;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9em;flex:1;}
+.meta{font-size:.8rem;color:#7b8f96;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;}
+.chip{display:inline-block;background:#e6f4f6;color:var(--brand);border-radius:999px;padding:.15em .75em;font-size:.78rem;font-weight:600;}
+.chip.warm{background:#fdf0dc;color:#a4690f;}
+
+/* 赛事列表 */
+.match-row{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;margin-bottom:.8rem;transition:.2s;}
+.match-row:hover{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(8,61,71,.08);}
+.match-time{font-weight:800;color:var(--brand-dark);font-size:.95rem;min-width:74px;}
+.match-name{font-size:.98rem;color:var(--ink);}
+.match-name small{display:block;color:#7b8f96;font-size:.8rem;font-weight:400;}
+.match-state{font-size:.8rem;font-weight:700;color:#0b8a5a;background:#e3f7ee;border-radius:999px;padding:.2em .8em;white-space:nowrap;}
+.match-state.soon{color:#a4690f;background:#fdf0dc;}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.filter-btn{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.4em 1.05em;font-size:.88rem;cursor:pointer;transition:.2s;}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* 数据统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem;}
+.stat strong{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--ink-soft);}
+
+/* 图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split .eyebrow{display:block;margin-bottom:.4rem;}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;}
+.checklist li{padding-left:1.9em;position:relative;margin-bottom:.7em;color:var(--ink-soft);}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;width:1.35em;height:1.35em;display:grid;place-items:center;background:#dff1f3;color:var(--brand);border-radius:50%;font-size:.8rem;font-weight:800;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:.25s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* 评论 & 互动 */
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;margin-bottom:.8rem;}
+.comment .who{display:flex;justify-content:space-between;gap:1rem;font-size:.85rem;color:#7b8f96;margin-bottom:.35em;}
+.comment .who b{color:var(--brand-dark);font-size:.92rem;}
+.comment p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.actions{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;margin-top:1.2rem;}
+.act{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45em 1.05em;font-size:.88rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.4em;transition:.2s;font-family:inherit;}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.liked{background:#eaf7f0;border-color:#7ecfa8;color:#0b8a5a;}
+.act.saved{background:#fdf0dc;border-color:#eec287;color:#a4690f;}
+
+/* 页脚 */
+footer.site{background:var(--brand-dark);color:#b9d7dc;padding:2.8rem 0 1.4rem;font-size:.9rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7em;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;}
+footer.site a{color:#b9d7dc;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.5em;}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb6bd;}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;padding:.7em 1.3em;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:60;}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(8,40,47,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:120;}
+.modal.open{display:flex;}
+.modal-inner{background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.6rem 1.7rem;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3);}
+.modal-inner h3{margin-top:0;}
+.modal-inner p{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.35rem;color:var(--ink-soft);cursor:pointer;}
+.form-row{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.85rem;}
+.form-row label{font-size:.85rem;font-weight:600;color:var(--brand-dark);}
+.form-row input,.form-row textarea{border:1px solid var(--line);border-radius:9px;padding:.55rem .7rem;font-size:.92rem;font-family:inherit;outline:none;}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(18,164,168,.15);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero .container{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(8,61,71,.12);display:none;}
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .9rem;}
+  .burger{display:block;}
+  .search-box input{width:110px;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .match-row{grid-template-columns:auto 1fr;row-gap:.3rem;}
+  .match-state{grid-column:2;justify-self:start;}
+  .footer-grid{grid-template-columns:1fr;}
+  h2{font-size:1.35rem;}
+  section.block{padding:2.4rem 0;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span><span class="dot"></span> 龙门直播足球 · 高清信号稳定在线</span>
+    <span>今日赛事 6 场 · 更新时间 2026/12/03</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="龙门直播足球 首页">
+      <span class="mark" aria-hidden="true">龙</span>
+      <span>龙门直播足球</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#schedule">赛程直播</a></li>
+        <li><a href="#features">观赛体验</a></li>
+        <li><a href="#analysis">战术解析</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索球队/赛事" aria-label="搜索球队或赛事">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="container">
+    <div>
+      <span class="badge">足球赛事直播平台</span>
+      <h1>龙门直播足球：把每一场足球比赛的现场感带到你眼前</h1>
+      <p>龙门直播足球聚焦高清足球赛事直播与赛前赛后解析，覆盖国内联赛、欧洲五大联赛、洲际杯赛与国家队赛事。多线路切换、低延迟画面与专业解说同步呈现，让每一次抢断、每一次射门都清晰可见。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#schedule">查看今日赛程</a>
+        <a class="btn btn-ghost" href="#features">了解观赛体验</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="焦点对阵">
+      <h3>今晚焦点对阵</h3>
+      <ul>
+        <li><span>滨江竞技 vs 海门联</span><span class="tag">20:00</span></li>
+        <li><span>北岭独立 vs 云港城</span><span class="tag">22:30</span></li>
+        <li><span>联赛第 18 轮 · 双线直播</span><span class="tag">多视角</span></li>
+        <li><span>赛前战术解析已上线</span><span class="tag">免费</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="block" id="features">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">观赛体验</span>
+      <h2>龙门直播足球为什么更适合长期看球</h2>
+      <p>我们把稳定性、清晰度和信息密度放在同一优先级。龙门直播足球在画质自适应、线路冗余与赛事资料整理上做了长期投入，让观看足球直播这件事回归简单。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="足球场草坪与看台，龙门直播足球高清赛事画面场景" loading="lazy">
+        <div class="card-body">
+          <h3>高清画质自适应</h3>
+          <p>根据网络状况自动在流畅、高清、超清之间切换，弱网环境下优先保证画面连续，避免关键进攻时刻卡顿。</p>
+          <div class="meta"><span class="chip">画质</span><span>多码率</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=800&q=70" alt="看台上的足球球迷与旗帜，龙门直播足球观赛氛围" loading="lazy">
+        <div class="card-body">
+          <h3>多线路低延迟</h3>
+          <p>主备线路自动切换，直播延迟控制在较小范围，配合实时比分条，做到画面与比分同步不脱节。</p>
+          <div class="meta"><span class="chip">稳定</span><span>低延迟</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=70" alt="足球比赛中的拼抢瞬间，龙门直播足球赛况追踪" loading="lazy">
+        <div class="card-body">
+          <h3>赛况信息同屏</h3>
+          <p>首发名单、换人记录、控球率与射门数据与画面同步更新，暂停回看时也不丢失比赛脉络。</p>
+          <div class="meta"><span class="chip">数据</span><span>实时</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="schedule">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">赛程直播</span>
+      <h2>今日与近期足球直播赛程</h2>
+      <p>按赛事类型筛选你关注的比赛。龙门直播足球的赛程会随官方安排滚动更新，开赛前 30 分钟开放直播间入口。</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="赛程筛选">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="league">国内联赛</button>
+      <button class="filter-btn" data-filter="euro">欧洲联赛</button>
+      <button class="filter-btn" data-filter="cup">杯赛</button>
+      <button class="filter-btn" data-filter="national">国家队</button>
+    </div>
+    <div id="matchList">
+      <div class="match-row" data-cat="league">
+        <div class="match-time">20:00</div>
+        <div class="match-name">滨江竞技 vs 海门联 <small>国内联赛 第 18 轮 · 龙门直播足球主直播厅</small></div>
+        <div class="match-state">直播中</div>
+      </div>
+      <div class="match-row" data-cat="euro">
+        <div class="match-time">22:30</div>
+        <div class="match-name">北岭独立 vs 云港城 <small>欧洲联赛 第 15 轮 · 双解说线路</small></div>
+        <div class="match-state soon">即将开始</div>
+      </div>
+      <div class="match-row" data-cat="cup">
+        <div class="match-time">23:45</div>
+        <div class="match-name">青川杯半决赛首回合 <small>杯赛淘汰制 · 加时与点球全覆盖</small></div>
+        <div class="match-state soon">即将开始</div>
+      </div>
+      <div class="match-row" data-cat="euro">
+        <div class="match-time">次日 03:00</div>
+        <div class="match-name">石桥城 vs 洛水联 <small>欧洲联赛 第 15 轮 · 战术视角</small></div>
+        <div class="match-state soon">预告</div>
+      </div>
+      <div class="match-row" data-cat="national">
+        <div class="match-time">次日 19:30</div>
+        <div class="match-name">国家队友谊赛 · 东岸队 vs 南岭队 <small>国家队档期 · 赛前 30 分钟开播</small></div>
+        <div class="match-state soon">预告</div>
+      </div>
+      <div class="match-row" data-cat="league">
+        <div class="match-time">12/05 20:00</div>
+        <div class="match-name">临江队 vs 白鹭联 <small>国内联赛 第 19 轮 · 保级关键战</small></div>
+        <div class="match-state soon">预告</div>
+      </div>
+    </div>
+    <p class="meta" id="filterHint" aria-live="polite">当前显示全部 6 场赛事。</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="eyebrow">稳定与清晰</span>
+        <h2>为足球直播而生的播放体验</h2>
+        <p>足球比赛的节奏密集，攻防转换往往发生在十几秒之内。龙门直播足球在播放器层面做了针对性的调度：开播即预加载首帧，缓冲期自动降码率，网络恢复后平滑升回高清，避免手动切换打断观赛节奏。</p>
+        <p>同时，我们对每一路信号进行可用性巡检，主线路异常时自动提示备用线路，确保重要比赛时段不因单点问题影响观看。</p>
+        <ul class="checklist">
+          <li>首帧快速加载，进入直播间即可看到画面</li>
+          <li>主备线路自动切换，减少长时间黑屏</li>
+          <li>实时比分条与比赛计时同步显示</li>
+          <li>支持全屏、画中画与移动端横屏观看</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?auto=format&fit=crop&w=900&q=70" alt="足球运动员在球场上奔跑，龙门直播足球稳定直播画面" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="analysis">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">战术解析</span>
+      <h2>龙门直播足球的赛前与赛后解读</h2>
+      <p>看球不只是看比分。我们用通俗的语言拆解阵型、跑位与攻防选择，帮助新球迷建立判断，也让老球迷多一个对照视角。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=900&q=70" alt="足球战术板与球场线条，龙门直播足球战术解析配图" loading="lazy">
+        <div class="card-body">
+          <h3>边路宽度如何撕开防线</h3>
+          <p>当对手收缩中路，边后卫的前插与边锋的内切形成错位。本期解析结合滨江竞技近三场比赛的跑动热区，说明宽度拉扯如何为中路创造二次进攻机会。</p>
+          <div class="meta"><span class="chip warm">战术</span><span>约 6 分钟阅读</span><button class="act js-save" type="button">收藏</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=70" alt="球场中圈与足球，龙门直播足球赛后复盘配图" loading="lazy">
+        <div class="card-body">
+          <h3>高位压迫的收益与代价</h3>
+          <p>高位压迫能压缩对手出球时间，但一旦第一道防线被穿透，后场空间会被迅速放大。我们复盘海门联的压迫触发点，看看他们如何控制风险。</p>
+          <div class="meta"><span class="chip warm">复盘</span><span>约 5 分钟阅读</span><button class="act js-save" type="button">收藏</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><strong>6</strong><span>今日直播场次</span></div>
+      <div class="stat"><strong>3</strong><span>可选解说线路</span></div>
+      <div class="stat"><strong>99.9%</strong><span>直播时段可用率</span></div>
+      <div class="stat"><strong>24h</strong><span>赛程滚动更新</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="news">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">赛事资讯</span>
+      <h2>龙门直播足球近期资讯</h2>
+      <p>围绕赛程、阵容与场地情况整理的信息摘要，帮助你快速掌握比赛背景。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1459865264687-595d652de67e?auto=format&fit=crop&w=800&q=70" alt="足球场全景，龙门直播足球赛事资讯报道配图" loading="lazy">
+        <div class="card-body">
+          <h3>滨江竞技公布轮换名单</h3>
+          <p>球队在连续双线作战后调整中前场配置，两名年轻球员进入首发。龙门直播足球将在开播前更新完整名单。</p>
+          <div class="meta"><span class="chip">阵容</span><span>12/03</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=800&q=70" alt="足球球迷挥动围巾，龙门直播足球现场氛围资讯" loading="lazy">
+        <div class="card-body">
+          <h3>海门联客场看台票售罄</h3>
+          <p>俱乐部公告显示本场客队看台配额已经全部放出，现场氛围预期热烈，直播画面将保留现场声轨。</p>
+          <div class="meta"><span class="chip">现场</span><span>12/03</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=800&q=70" alt="足球停在球场草皮上，龙门直播足球赛程信息配图" loading="lazy">
+        <div class="card-body">
+          <h3>青川杯次回合时间微调</h3>
+          <p>因场地维护安排，半决赛次回合开球时间后移 15 分钟，龙门直播足球同步更新了赛程与提醒。</p>
+          <div class="meta"><span class="chip">赛程</span><span>12/02</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">球迷讨论</span>
+      <h2>看球时大家都在聊什么</h2>
+    </div>
+    <div class="comment">
+      <div class="who"><b>看台上的风</b><span>12/03 19:42</span></div>
+      <p>今晚这场边路对位很有意思，主队右路压得很靠前，如果能早点转化出机会，比赛节奏会被彻底带走。</p>
+    </div>
+    <div class="comment">
+      <div class="who"><b>老周的战术板</b><span>12/03 18:10</span></div>
+      <p>龙门直播足球的赛前解析里提到了压迫触发点，回看上一场确实能对上，客队出球一旦被限制就有点乱。</p>
+    </div>
+    <div class="comment">
+      <div class="who"><b>南岭小球迷</b><span>12/02 22:35</span></div>
+      <p>多线路切换很实用，之前用手机看比赛最怕卡在关键进攻，现在基本不用手动折腾了。</p>
+    </div>
+    <div class="actions">
+      <button class="act js-like" type="button" data-count="128">👍 点赞 <span class="like-num">128</span></button>
+      <button class="act js-save" type="button">🔖 收藏本页</button>
+      <button class="act js-copy" type="button">🔗 复制链接</button>
+      <button class="act js-share" type="button">📣 分享提示</button>
+      <button class="act js-report" type="button">⚑ 反馈</button>
+      <button class="act js-submit" type="button">✍ 投稿</button>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">常见问题</span>
+      <h2>关于龙门直播足球的常见疑问</h2>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">龙门直播足球的直播是免费观看的吗？</button>
+      <div class="faq-a"><p>常规赛事直播与赛前解析页面可直接访问。部分特殊通告场次会在页面内提前标注开放范围，请以直播间入口提示为准。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">手机端看直播会卡顿吗？</button>
+      <div class="faq-a"><p>播放器会根据网络情况自动调整码率，弱网时优先保证连续播放。建议在 Wi-Fi 或信号稳定的环境下观看，并关闭后台占用带宽的应用。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">赛程时间临时变动在哪里查看？</button>
+      <div class="faq-a"><p>赛程板块会滚动更新，时间调整会在对应比赛中标注。你也可以使用站内搜索框输入球队名称，快速定位相关场次。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">错过直播还能看回放吗？</button>
+      <div class="faq-a"><p>多数焦点场次会在赛后整理精华回放与战术复盘文章，入口位于赛事资讯板块，具体可用范围以页面展示为准。</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.8rem"><span class="mark" aria-hidden="true">龙</span><span>龙门直播足球</span></div>
+        <p>龙门直播足球是一个面向足球爱好者的赛事直播与资讯平台，关注高清观看体验、赛程信息整理与战术内容解读。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#schedule">赛程直播</a></li>
+          <li><a href="#features">观赛体验</a></li>
+          <li><a href="#analysis">战术解析</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#top">龙门直播足球</a></li>
+          <li><a href="#schedule">足球直播赛程</a></li>
+          <li><a href="#analysis">足球战术解析</a></li>
+          <li><a href="#faq">直播常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>直播时段可用率监控</li>
+          <li>赛程信息滚动更新</li>
+          <li>多线路观看支持</li>
+          <li>内容反馈通道开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 龙门直播足球 · 页面信息更新于 2026/12/03</span>
+      <span>专注足球赛事直播与观赛体验</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">反馈</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '×' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮滚动 */
+  var sections = ['top','features','schedule','analysis','news','faq'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    var rows = document.querySelectorAll('#matchList .match-row');
+    var found = 0;
+    rows.forEach(function(row){
+      var hit = !q || row.textContent.indexOf(q) !== -1;
+      row.style.display = hit ? '' : 'none';
+      if(hit) found++;
+    });
+    document.getElementById('filterHint').textContent = q
+      ? (found ? '搜索“' + q + '”找到 ' + found + ' 场相关赛事。' : '未找到与“' + q + '”相关的赛事，试试其他球队名称。')
+      : '当前显示全部 6 场赛事。';
+    document.getElementById('schedule').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      var rows = document.querySelectorAll('#matchList .match-row');
+      var count = 0;
+      rows.forEach(function(row){
+        var show = cat === 'all' || row.getAttribute('data-cat') === cat;
+        row.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      document.getElementById('filterHint').textContent = '当前显示 ' + count + ' 场赛事。';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-num');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '👍 已赞 ' : '👍 点赞 ';
+      toast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已收藏，可在本机再次查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); })
+        .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        toast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('.js-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+      }else{
+        toast('请复制页面链接分享给球友');
+      }
+    });
+  });
+
+  /* 弹窗通用 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 反馈弹窗 */
+  document.querySelectorAll('.js-report').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('反馈与举报', '<p>如果发现画面异常、赛程信息有误或内容问题，请留下说明，我们会尽快核查。</p>' +
+        '<div class="form-row"><label for="fbType">问题类型</label><select id="fbType" style="border:1px solid #d7e3e6;border-radius:9px;padding:.55rem .7rem;font-size:.92rem;font-family:inherit;"><option>画面或线路问题</option><option>赛程信息有误</option><option>内容反馈</option><option>其他</option></select></div>' +
+        '<div class="form-row"><label for="fbText">补充说明</label><textarea id="fbText" rows="3" placeholder="简单描述你遇到的问题"></textarea></div>' +
+        '<button class="btn btn-primary" id="fbSend" type="button">提交反馈</button>');
+    });
+  });
+
+  /* 投稿弹窗 */
+  document.querySelectorAll('.js-submit').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('投稿入口', '<p>欢迎分享与足球赛事相关的观察、复盘或现场记录，通过后可展示在资讯板块。</p>' +
+        '<div class="form-row"><label for="subTitle">标题</label><input id="subTitle" type="text" placeholder="例如：一场边路对位的复盘"></div>' +
+        '<div class="form-row"><label for="subMail">联系方式</label><input id="subMail" type="email" placeholder="用于接收通知（不会公开展示）"></div>' +
+        '<div class="form-row"><label for="subText">正文摘要</label><textarea id="subText" rows="3" placeholder="写下核心观点"></textarea></div>' +
+        '<button class="btn btn-primary" id="subSend" type="button">提交稿件</button>');
+    });
+  });
+
+  /* 弹窗内按钮委托 */
+  modalBody.addEventListener('click', function(e){
+    if(e.target.id === 'fbSend' || e.target.id === 'subSend'){
+      closeModal();
+      toast(e.target.id === 'fbSend' ? '反馈已提交，感谢你的帮助' : '稿件已提交，我们会尽快查看');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "龙门直播足球",
+      "url": "https://www.longmen-football.example.com/",
+      "description": "龙门直播足球提供高清足球赛事直播、赛程资讯与战术解析。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "龙门直播足球",
+      "url": "https://www.longmen-football.example.com/",
+      "description": "专注足球赛事直播与观赛体验的平台。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "龙门直播足球的直播是免费观看的吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "常规赛事直播与赛前解析页面可直接访问，部分特殊通告场次会在页面内提前标注开放范围。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机端看直播会卡顿吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "播放器会根据网络情况自动调整码率，弱网时优先保证连续播放。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
