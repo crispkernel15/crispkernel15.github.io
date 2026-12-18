@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第一夜小妾把老爷累死了_民间奇案故事_宅斗夜话传说</title>
+<meta name="description" content="第一夜小妾把老爷累死了，一则流传于民间的宅门奇案故事。本站整理故事来龙去脉、人物评点与夜话闲谈，带你读尽旧宅院里的惊心一夜。">
+<meta name="keywords" content="第一夜小妾把老爷累死了,民间奇案故事,宅斗夜话传说">
+<meta name="author" content="夜话奇案馆">
+<meta property="og:title" content="第一夜小妾把老爷累死了_民间奇案故事_宅斗夜话传说">
+<meta property="og:description" content="第一夜小妾把老爷累死了，一则流传于民间的宅门奇案故事，整理故事来龙去脉、人物评点与夜话闲谈。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2230;
+  --ink-soft:#3a4256;
+  --paper:#f4f1ea;
+  --card:#ffffff;
+  --brand:#8a2f4a;
+  --brand-dark:#6b2137;
+  --brand-soft:#f3e2e6;
+  --gold:#b8893d;
+  --line:#e2dcd1;
+  --muted:#6d7280;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(29,34,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Serif SC","Songti SC","STSong",serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,92%);margin:0 auto}
+section{scroll-margin-top:78px}
+
+/* ===== 顶部导航 ===== */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,241,234,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.02rem;font-weight:700;letter-spacing:.03em;color:var(--brand-dark);line-height:1.3;max-width:46%}
+.logo small{display:block;font-size:.62rem;font-weight:400;letter-spacing:.22em;color:var(--muted);margin-top:2px}
+.nav-links{display:flex;gap:1.35rem;list-style:none;font-size:.92rem}
+.nav-links a{position:relative;padding:.25rem 0;color:var(--ink-soft);transition:color .25s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand);transition:width .28s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.burger{
+  display:none;width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);cursor:pointer;flex-direction:column;justify-content:center;
+  align-items:center;gap:5px;transition:border-color .2s;
+}
+.burger:hover{border-color:var(--brand)}
+.burger span{width:20px;height:2px;background:var(--ink);transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 85% 0%,#3b1524 0%,#1d2230 55%,#141826 100%);
+  color:#f6f2ea;
+  padding:4.6rem 0 4.2rem;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.16;filter:saturate(.6);
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.72rem;letter-spacing:.3em;color:var(--gold);
+  border:1px solid rgba(184,137,61,.5);border-radius:999px;padding:.25rem .85rem;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.85rem);line-height:1.35;letter-spacing:.01em;font-weight:700}
+.hero h1 em{font-style:normal;color:#f0c9c0}
+.hero p.lead{margin-top:1.1rem;color:#d9d3c8;font-size:1rem;max-width:38em}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
+.tag{
+  font-size:.76rem;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);color:#ece7dd;
+  cursor:pointer;transition:.25s;
+}
+.tag:hover,.tag:focus-visible{background:var(--gold);border-color:var(--gold);color:#1d2230}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.12)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;font-size:.78rem;padding:.8rem 1rem;
+  background:linear-gradient(transparent,rgba(0,0,0,.78));color:#eee7dc;
+}
+
+/* ===== 通用区块标题 ===== */
+.section{padding:4rem 0}
+.section-head{max-width:44em;margin-bottom:2.2rem}
+.section-head .kicker{color:var(--brand);font-size:.76rem;letter-spacing:.28em;display:block;margin-bottom:.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.4;color:var(--ink)}
+.section-head p{margin-top:.7rem;color:var(--muted);font-size:.95rem}
+
+/* ===== 故事正文 ===== */
+.story-grid{display:grid;grid-template-columns:2fr 1fr;gap:2.2rem;align-items:start}
+.story-body p{margin-bottom:1.15rem;color:var(--ink-soft);text-align:justify}
+.story-body p:first-of-type::first-letter{
+  float:left;font-size:3rem;line-height:1;padding:.15rem .55rem 0 0;color:var(--brand);font-weight:700;
+}
+.pullquote{
+  border-left:4px solid var(--gold);background:var(--card);padding:1.1rem 1.35rem;
+  border-radius:0 var(--radius) var(--radius) 0;margin:1.6rem 0;color:var(--ink);
+  font-size:1rem;box-shadow:var(--shadow);
+}
+.aside-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+}
+.aside-card h3{font-size:1.02rem;margin-bottom:.85rem;color:var(--brand-dark);letter-spacing:.04em}
+.aside-card ul{list-style:none;font-size:.9rem}
+.aside-card li{padding:.5rem 0;border-bottom:1px dashed var(--line);color:var(--ink-soft)}
+.aside-card li:last-child{border-bottom:none}
+.aside-card li span{color:var(--brand);font-weight:700;margin-right:.35rem}
+.mini-figure{margin-top:1.2rem;border-radius:10px;overflow:hidden}
+.mini-figure figcaption{font-size:.75rem;color:var(--muted);padding:.45rem .1rem}
+
+/* ===== 人物评点卡片 ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.person-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.person-card:hover,.person-card:focus-within{
+  transform:translateY(-6px);box-shadow:0 16px 34px rgba(29,34,48,.14);border-color:#d8b9c2;
+}
+.person-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.person-card .pc-body{padding:1.15rem 1.2rem 1.3rem}
+.person-card h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.4rem}
+.person-card p{font-size:.89rem;color:var(--muted);line-height:1.75}
+.person-card .role{font-size:.72rem;letter-spacing:.18em;color:var(--gold);display:block;margin-bottom:.35rem}
+
+/* ===== 夜话归档（筛选 + 搜索） ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.36rem .95rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);
+  transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  font-family:inherit;font-size:.88rem;padding:.45rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);width:220px;outline:none;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.note{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .28s,border-color .28s;
+}
+.note:hover{transform:translateY(-4px);border-color:#d8b9c2}
+.note .note-tag{font-size:.7rem;letter-spacing:.16em;color:var(--gold)}
+.note h3{font-size:1rem;color:var(--ink);line-height:1.5}
+.note p{font-size:.86rem;color:var(--muted);flex:1}
+.note-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{
+  border:1px solid var(--line);background:transparent;border-radius:999px;cursor:pointer;
+  font-size:.8rem;padding:.22rem .7rem;color:var(--muted);font-family:inherit;transition:.22s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);font-size:.92rem;padding:2rem 0}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:52em;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.85rem;overflow:hidden;transition:border-color .25s}
+.faq-item.open{border-color:#d8b9c2}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  font-size:.96rem;color:var(--ink);padding:1rem 1.2rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{color:var(--brand);font-size:1.1rem;transition:transform .3s;flex-shrink:0}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .38s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.89rem;color:var(--muted);line-height:1.8}
+
+/* ===== 互动条 ===== */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.8rem;
+}
+.act{
+  font-family:inherit;font-size:.86rem;padding:.5rem 1.1rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);transition:.22s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.act.done{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ===== 页脚 ===== */
+footer{background:#181d29;color:#c8c3b9;padding:3rem 0 2rem;font-size:.86rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h4{font-size:.92rem;color:#f1ede4;margin-bottom:.8rem;letter-spacing:.1em}
+footer ul{list-style:none}
+footer li{padding:.24rem 0}
+footer a{color:#c8c3b9;transition:color .2s}
+footer a:hover{color:var(--gold)}
+.foot-brand p{max-width:32em;line-height:1.9;color:#9d998f;margin-top:.6rem}
+.copyright{border-top:1px solid #2a3040;padding-top:1.2rem;color:#8a867d;font-size:.78rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+
+/* ===== 回到顶部 ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);cursor:pointer;
+  box-shadow:0 6px 18px rgba(29,34,48,.16);font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:.3s;z-index:60;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ===== Toast ===== */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d2230;color:#f4f1ea;font-size:.85rem;padding:.6rem 1.2rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.32s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .note-grid{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .34s ease;
+  }
+  .nav-links.open{max-height:340px}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.9rem 5%}
+  .burger{display:flex}
+  .hero{padding:3.2rem 0 3rem}
+  .section{padding:2.8rem 0}
+  .grid-3{grid-template-columns:1fr}
+  .note-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .logo{max-width:70%;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="返回首页">
+      第一夜小妾把老爷累死了
+      <small>夜话奇案馆</small>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">案发一夜</a></li>
+        <li><a href="#people">人物评点</a></li>
+        <li><a href="#archive">夜话归档</a></li>
+        <li><a href="#faq">疑点问答</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">民 间 奇 案 · 夜 话</span>
+        <h1 id="heroTitle">第一夜小妾把老爷累死了，<em>这桩宅门奇案到底是真是假</em></h1>
+        <p class="lead">
+          “第一夜小妾把老爷累死了”是流传甚广的宅门奇案传说。故事说的是一场热闹的纳妾喜事，次日清晨却传出老爷暴亡的惊变。本站循着旧宅院的传闻，梳理故事脉络、人物关系与种种疑点，为读者还原这一夜的来龙去脉。
+        </p>
+        <div class="hero-meta">
+          <button class="tag" data-filter="奇案">奇案</button>
+          <button class="tag" data-filter="宅斗">宅斗</button>
+          <button class="tag" data-filter="夜话">夜话</button>
+          <button class="tag" data-filter="评点">评点</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+             alt="深夜古宅院落的灯火与月色，对应第一夜小妾把老爷累死了故事发生的场景" width="900" height="675" loading="eager">
+        <figcaption>旧宅深院，一夜之间传遍街坊的奇闻。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 案发一夜 -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CASE 01</span>
+        <h2 id="storyTitle">案发一夜：从喜宴灯火到清晨惊变</h2>
+        <p>一则被讲了上百年的宅门传闻，细节在口耳之间不断生长，却始终绕不开那个令人咋舌的标题。</p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-body">
+          <p>
+            故事发生在一座三进的老宅里。老爷年过五旬，家境殷实，前头几位夫人或病或故，院中人丁渐稀。这年秋后，媒人牵线，说定了城西一户人家的女儿做小妾。吹吹打打，红烛高烧，宾客散尽时已是更深露重。按老宅里的旧例，这一夜最是讲究，灯火要燃到天明，丫鬟小厮守在廊下，不敢出声。
+          </p>
+          <p>
+            谁也没料到，第二天日头都爬上屋脊了，正房里仍没动静。管家连着唤了三回，才推门进去，只见老爷卧在榻上，面色灰白，人去得悄无声息。消息像风一样从后院刮到前院，从街口刮到茶楼。人们说，新入门的小妾第一夜就出了这档子事，“第一夜小妾把老爷累死了”这句话，就这样被嚼成了巷子里的谈资。
+          </p>
+          <div class="pullquote">
+            奇案之所以奇，不在这一夜发生了什么，而在人心愿意相信什么。
+          </div>
+          <p>
+            细细追问下去，传闻里的矛盾不少。有人说老爷本就抱病多时，请了几回大夫都没见效；有人说那夜院里曾听到一阵急促的脚步声，天亮前有人从侧门出去过；也有人说新娘子从进门起就面带泪痕，是被逼着上轿的。众说纷纭，各执一词，真相于是被一层层的猜测盖住了。
+          </p>
+          <p>
+            在民间的版本中，这一夜的细节被讲得越来越满：什么香炉里多添了一味料，什么枕头下压着一封未写完的信，什么后院的花忽然全谢了。这些说法听着玄乎，却也照见了一个老道理——宅门之中的事，往往不是一个人的事，而是一群人守在灯下、各有心思的事。
+          </p>
+          <p>
+            后来，族中长辈出面料理后事，官府也派人问过话。卷宗早就不见踪影，留下的只是一句被反复转述的结论与几段添油加醋的闲话。今天再来看这桩旧闻，它更像一面镜子：一边照出旧时深宅的规矩与压抑，一边照出看客们对“一夜之间”的热切想象。第一夜小妾把老爷累死了，这八个字的分量，早已超过了一件家事本身。
+          </p>
+          <p>
+            所以本站不急着替这段往事盖棺定论。我们只把听来的、读来的、被人反复传说的部分一一记下，标出那些说得通的地方和说不通的地方，请读者自己体会旧宅院里的凉与热。毕竟夜话的趣味，在于追问，而不在于结论。
+          </p>
+        </article>
+
+        <aside>
+          <div class="aside-card">
+            <h3>案情关目</h3>
+            <ul>
+              <li><span>一</span>秋后纳妾，红烛高烧，宾客夜半方散</li>
+              <li><span>二</span>晨起无应，管家推门，老爷已然气绝</li>
+              <li><span>三</span>街巷风传，一句奇谈传遍四方</li>
+              <li><span>四</span>官差问话，卷宗年久散佚</li>
+              <li><span>五</span>众说纷纭，真相沉入夜色</li>
+            </ul>
+            <figure class="mini-figure">
+              <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=65"
+                   alt="雾气笼罩的旧宅院落小径，对应第一夜小妾把老爷累死了传闻中的深宅场景"
+                   width="700" height="470" loading="lazy">
+              <figcaption>雾起的清晨，也是传闻开始的时辰。</figcaption>
+            </figure>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物评点 -->
+  <section class="section" id="people" aria-labelledby="peopleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CAST 02</span>
+        <h2 id="peopleTitle">人物评点：深宅里的每一个人都有立场</h2>
+        <p>一件家事被讲成奇案，靠的从来不是一个人。把镜头拉近，看清那些守在灯下的面孔。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="person-card" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=65"
+               alt="灯下低头的年轻女子形象，代表第一夜小妾把老爷累死了传闻中的小妾"
+               width="700" height="438" loading="lazy">
+          <div class="pc-body">
+            <span class="role">小 妾</span>
+            <h3>被推上风口的新人</h3>
+            <p>传闻里她是最关键的人，却也是最少被听见的人。进门第一夜便卷入风暴，她的话在族老与看客之间没有多少分量。</p>
+          </div>
+        </article>
+
+        <article class="person-card" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=65"
+               alt="神情凝重的中年男子形象，代表第一夜小妾把老爷累死了故事里的老爷"
+               width="700" height="438" loading="lazy">
+          <div class="pc-body">
+            <span class="role">老 爷</span>
+            <h3>旧宅的主人与病中人</h3>
+            <p>传闻说他体面好面子，喜事办得极张扬。可据街坊说法，他入秋以后便精神不济，常常咳到半夜，早已不是硬朗光景。</p>
+          </div>
+        </article>
+
+        <article class="person-card" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=65"
+               alt="屋檐下执笔记录的旁观者形象，代表第一夜小妾把老爷累死了奇案的记录与传述者"
+               width="700" height="438" loading="lazy">
+          <div class="pc-body">
+            <span class="role">看 客</span>
+            <h3>巷子里的传述者</h3>
+            <p>没有看客，奇案不过是一件旧家事。一传十、十传百，细节在嘴边被添上油彩，最终塑成大家愿意相信的模样。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 夜话归档 -->
+  <section class="section" id="archive" aria-labelledby="archiveTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ARCHIVE 03</span>
+        <h2 id="archiveTitle">夜话归档：围绕这桩奇案的读与谈</h2>
+        <p>按标签筛选，或直接搜索你关心的人物与疑点，找出对应的夜话笔记。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="夜话标签筛选">
+        <button class="chip active" data-cat="全部">全部</button>
+        <button class="chip" data-cat="奇案">奇案</button>
+        <button class="chip" data-cat="宅斗">宅斗</button>
+        <button class="chip" data-cat="夜话">夜话</button>
+        <button class="chip" data-cat="评点">评点</button>
+        <label class="search-box">
+          <span class="sr-only" style="position:absolute;left:-9999px">搜索夜话</span>
+          <input type="search" id="noteSearch" placeholder="搜索人物、疑点、关键词…" aria-label="搜索夜话笔记">
+        </label>
+      </div>
+
+      <div class="note-grid" id="noteGrid">
+        <article class="note" data-cat="奇案" data-text="小妾 第一夜 传闻 细节">
+          <span class="note-tag">奇 案</span>
+          <h3>第一夜究竟发生了什么</h3>
+          <p>灯火燃到天明、廊下无人敢语，传闻里的这一夜被讲得神神秘秘。把各家说法摆在一起看，反而露出几个前后不合的空当。</p>
+          <div class="note-foot">
+            <button class="like-btn" data-likes="128"><span>♡</span><span class="num">128</span></button>
+            <span style="font-size:.75rem;color:var(--muted)">夜话笔记</span>
+          </div>
+        </article>
+
+        <article class="note" data-cat="宅斗" data-text="深宅 规矩 名分 后院">
+          <span class="note-tag">宅 斗</span>
+          <h3>深宅后院的名分之争</h3>
+          <p>小妾入门，动的不只是婚书，还有一院人的位置与脸面。名分一变，赏钱、住处、伺候的人都跟着变，心思也便跟着动起来。</p>
+          <div class="note-foot">
+            <button class="like-btn" data-likes="96"><span>♡</span><span class="num">96</span></button>
+            <span style="font-size:.75rem;color:var(--muted)">夜话笔记</span>
+          </div>
+        </article>
+
+        <article class="note" data-cat="评点" data-text="老爷 病体 大夫 旧疾">
+          <span class="note-tag">评 点</span>
+          <h3>老爷的病，传闻里鲜少提及</h3>
+          <p>多方转述都提到他入秋后久咳不愈，甚至请过两回大夫。这层事实被热闹的喜事盖住了，也被猎奇的标题盖住了。</p>
+          <div class="note-foot">
+            <button class="like-btn" data-likes="142"><span>♡</span><span class="num">142</span></button>
+            <span style="font-size:.75rem;color:var(--muted)">夜话笔记</span>
+          </div>
+        </article>
+
+        <article class="note" data-cat="夜话" data-text="官府 问话 卷宗 吏役">
+          <span class="note-tag">夜 话</span>
+          <h3>官差问话那半日</h3>
+          <p>官府来人问过话，却没有留下说得清的结论。卷宗年久散佚，只剩街坊口中那半日的情形，越传越像戏台上的桥段。</p>
+          <div class="note-foot">
+            <button class="like-btn" data-likes="77"><span>♡</span><span class="num">77</span></button>
+            <span style="font-size:.75rem;color:var(--muted)">夜话笔记</span>
+          </div>
+        </article>
+
+        <article class="note" data-cat="奇案" data-text="媒人 上轿 城西 泪痕">
+          <span class="note-tag">奇 案</span>
+          <h3>上轿那天她脸上的泪</h3>
+          <p>不止一人说起，新娘子被抬进门时眼睛是红的。是舍不得娘家，还是别有心事？这一节的差距，恰是各版故事分歧最大的地方。</p>
+          <div class="note-foot">
+            <button class="like-btn" data-likes="215"><span>♡</span><span class="num">215</span></button>
+            <span style="font-size:.75rem;color:var(--muted)">夜话笔记</span>
+          </div>
+        </article>
+
+        <article class="note" data-cat="宅斗" data-text="管家 侧门 脚步声 夜半">
+          <span class="note-tag">宅 斗</span>
+          <h3>侧门与那一阵脚步声</h3>
+          <p>有人咬定天亮前侧门响过，也有人说是巡夜的伙计。深宅里最不缺的就是声音，缺的是愿意作证的人。</p>
+          <div class="note-foot">
+            <button class="like-btn" data-likes="63"><span>♡</span><span class="num">63</span></button>
+            <span style="font-size:.75rem;color:var(--muted)">夜话笔记</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none">没有找到相关夜话，换个关键词试试。</p>
+
+      <div class="action-bar">
+        <button class="act" id="likeAll" aria-pressed="false">为这篇夜话点赞</button>
+        <button class="act" id="favBtn" aria-pressed="false">收藏本页</button>
+        <button class="act" id="copyBtn">复制本页链接</button>
+        <button class="act" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 疑点问答 -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="kicker">FAQ 04</span>
+        <h2 id="faqTitle">疑点问答：读者最常追问的六个问题</h2>
+        <p style="margin-left:auto;margin-right:auto">关于“第一夜小妾把老爷累死了”的说法，问题总比答案多。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这句话是真的发生过吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>没有可核实的卷宗留下，各家说法也不一致。它更像一则被反复转述的宅门传闻，故事内核可能有原型，但细节大多来自后来人的加工与想象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么标题里强调“第一夜”？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>“第一夜”自带戏剧张力，最容易被人记住和传播。故事的重点其实不在时辰，而在那一夜里深宅中多方关系的骤然收紧。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老爷的身体状况如何？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>转述中多次提到他入秋后久咳不愈、精神不济，还延请过大夫。这一层细节在热闹的喜事中被盖住，却可能是理解整件事的关键。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小妾在故事里是什么处境？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>她的名分由别人决定，住处、月钱、伺候的人都随名分变动。传闻里她被推到最前，却也是最少有机会开口自陈的人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">传闻为什么越传越玄？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>茶楼里讲一段奇闻，添一点油彩才好听。细节在口耳之间被补齐、被夸张，最终塑成一个大家乐于相信的模样。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站如何整理这类旧闻？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>把各家说法并列摆出，标出说得通与说不通的地方，不轻易替往事盖棺定论，让读者自己体会旧宅院的凉热。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle" style="background:#efe9dd">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ABOUT 05</span>
+        <h2 id="aboutTitle">关于夜话奇案馆</h2>
+      </div>
+      <div class="story-grid">
+        <div class="story-body">
+          <p>
+            夜话奇案馆是一个专注民间奇案与宅门旧闻的整理栏目。我们相信，一件旧事之所以能被讲上百年，不只因为它奇，更因为它照见了人情世故里最常被遮住的那一面。
+          </p>
+          <p>
+            “第一夜小妾把老爷累死了”是我们归档较早的一则夜话。它篇幅不长，却几乎包含了旧宅传闻的全部要素：仓促的喜事、说不清的病、忽然紧闭的门，以及一群守在巷口等着讲下一句的人。我们的工作，就是把这些要素逐一摊开来看。
+          </p>
+          <p>
+            欢迎你在读过之后，留下自己的判断。夜话的乐趣从不在定论，而在灯下那一句“那可不一定”。
+          </p>
+        </div>
+        <aside>
+          <div class="aside-card">
+            <h3>栏目主张</h3>
+            <ul>
+              <li><span>·</span>并列说法，不作妄断</li>
+              <li><span>·</span>尊重旧闻，警惕猎奇</li>
+              <li><span>·</span>关注深宅中沉默的人</li>
+              <li><span>·</span>只谈故事，不涉现实</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>夜话奇案馆</h4>
+        <p>整理民间奇案与宅门旧闻，围绕“第一夜小妾把老爷累死了”等夜话故事，为读者梳理脉络、标注疑点，供灯下闲读。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#story">案发一夜</a></li>
+          <li><a href="#people">人物评点</a></li>
+          <li><a href="#archive">夜话归档</a></li>
+          <li><a href="#faq">疑点问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>夜话标签</h4>
+        <ul>
+          <li><a href="#archive">民间奇案故事</a></li>
+          <li><a href="#archive">宅斗夜话传说</a></li>
+          <li><a href="#archive">深宅人物评点</a></li>
+          <li><a href="#about">关于本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 夜话奇案馆 · 本站故事为民间传闻整理，仅供阅读</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"夜话奇案馆",
+  "url":"https://example.com/",
+  "description":"整理民间奇案与宅门旧闻，围绕第一夜小妾把老爷累死了等夜话故事梳理脉络与疑点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"夜话奇案馆"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var notes = document.querySelectorAll('#noteGrid .note');
+  var searchInput = document.getElementById('noteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    notes.forEach(function(note){
+      var cat = note.getAttribute('data-cat');
+      var text = (note.getAttribute('data-text') + ' ' + note.textContent).toLowerCase();
+      var okCat = (currentCat === '全部' || cat === currentCat);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      note.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 首屏标签按钮 -> 跳到归档并筛选 */
+  document.querySelectorAll('.hero .tag').forEach(function(t){
+    t.addEventListener('click', function(){
+      var cat = t.getAttribute('data-filter');
+      chips.forEach(function(c){
+        c.classList.toggle('active', c.getAttribute('data-cat') === cat);
+      });
+      currentCat = cat;
+      applyFilter();
+      document.getElementById('archive').scrollIntoView({behavior:'smooth'});
+      toast('已筛选：' + cat);
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        heart.textContent = '♥';
+        btn.setAttribute('aria-pressed','true');
+      }else{
+        n -= 1;
+        heart.textContent = '♡';
+        btn.setAttribute('aria-pressed','false');
+      }
+      btn.setAttribute('data-likes', String(n));
+      numEl.textContent = n;
+    });
+  });
+
+  /* ---------- 底部大按钮：点赞 / 收藏 / 复制 / 分享 ---------- */
+  var likeAll = document.getElementById('likeAll');
+  likeAll.addEventListener('click', function(){
+    var on = likeAll.classList.toggle('done');
+    likeAll.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeAll.textContent = on ? '已为这篇夜话点赞 ♥' : '为这篇夜话点赞';
+    toast(on ? '谢谢你的认可' : '已取消点赞');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('done');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '已收藏本页 ★' : '收藏本页';
+    toast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  var pageUrl = 'https://example.com/#story';
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    copyText(pageUrl).then(function(){
+      copyBtn.classList.add('done');
+      copyBtn.textContent = '链接已复制 ✓';
+      toast('本页链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('done');
+        copyBtn.textContent = '复制本页链接';
+      }, 2600);
+    }).catch(function(){
+      toast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '第一夜小妾把老爷累死了 · 夜话奇案馆',
+        text: '一则流传甚广的宅门奇案传说，来读读看。',
+        url: pageUrl
+      }).catch(function(){});
+    }else{
+      toast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 窗口缩放时修正 FAQ 高度 ---------- */
+  window.addEventListener('resize', function(){
+    var openItem = document.querySelector('.faq-item.open .faq-a');
+    if(openItem){ openItem.style.maxHeight = openItem.scrollHeight + 'px'; }
+  });
+})();
+</script>
+</body>
+  </html>
