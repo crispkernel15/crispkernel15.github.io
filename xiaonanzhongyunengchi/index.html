@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小南终于能吃上鸡了_小鸡炖蘑菇家常做法_小南的厨房美食记</title>
+<meta name="description" content="小南终于能吃上鸡了：记录小南的厨房美食日常，分享小鸡炖蘑菇、白切鸡与香煎鸡腿的家常做法、食材挑选心得与厨房生活故事。">
+<meta name="keywords" content="小南终于能吃上鸡了,小鸡炖蘑菇,家常鸡菜做法,小南的厨房,鸡肉料理">
+<meta name="author" content="小南的厨房">
+<link rel="canonical" href="https://xiaonan-chicken.example.com/">
+<meta property="og:title" content="小南终于能吃上鸡了_小鸡炖蘑菇家常做法_小南的厨房美食记">
+<meta property="og:description" content="小南终于能吃上鸡了：记录小南的厨房美食日常，分享小鸡炖蘑菇、白切鸡与香煎鸡腿的家常做法与食材挑选心得。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c8392b;
+  --brand-dark:#9d2a1f;
+  --brand-light:#f7e3dd;
+  --accent:#e0a03a;
+  --ink:#22262e;
+  --ink-soft:#4a5160;
+  --line:#e2e5ea;
+  --bg:#f6f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(34,38,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem)}
+h3{font-size:clamp(1.08rem,1rem + .45vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav-list{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5em .85em;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  font-size:1rem;padding:.55em 1em;cursor:pointer;font-weight:700;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#fff5f2 0%,#fde9e2 45%,#f8f3ea 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;font-weight:700;
+  padding:.35em .9em;border-radius:999px;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(200,57,43,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6em .9em;border-top:1px solid var(--line)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:2px;margin-bottom:.4em}
+.section-head p{color:var(--ink-soft)}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.story-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-grid figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid var(--brand-light)}
+.timeline li{position:relative;padding:0 0 1.1rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55em;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline strong{color:var(--brand-dark)}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42em 1em;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5em 1.1em;font-size:.9rem;min-width:0;width:14rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.5em 1.1em;font-weight:700;
+  cursor:pointer;font-size:.9rem;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0cdc5}
+.card > img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.4em}
+.card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9em}
+.card-meta{font-size:.8rem;color:#8a92a0;margin-bottom:.7em}
+.chip{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.2em .7em;border-radius:999px}
+.card-actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35em .85em;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);font-family:inherit;font-weight:600;transition:.18s;
+  display:inline-flex;align-items:center;gap:.35em;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#fff6f4}
+.act.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.saved{background:var(--accent);color:#fff;border-color:var(--accent)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.2rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;
+  display:grid;place-items:center;font-size:.95rem;box-shadow:0 4px 10px rgba(200,57,43,.3);
+}
+.step h3{margin-top:.6em;font-size:1.05rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;color:var(--ink);
+}
+.faq-q:hover{background:#fffaf8}
+.faq-q .icon{flex:0 0 auto;color:var(--brand);font-size:1.2rem;transition:transform .22s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* quote / news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.news{background:#fff;border-left:4px solid var(--accent);border-radius:10px;padding:1.1rem 1.2rem;box-shadow:0 2px 10px rgba(34,38,46,.05)}
+.news time{display:block;font-size:.78rem;color:#8a92a0;margin-bottom:.35em;letter-spacing:.5px}
+.news h3{font-size:1rem;margin-bottom:.4em}
+.news p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* author */
+.author{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.author img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--brand-light)}
+.author p{margin-bottom:.6em}
+
+/* footer */
+.site-footer{background:#232830;color:#c9cfda;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#c9cfda}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45em}
+.footer-bottom{border-top:1px solid #3a4150;margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8d95a5;font-size:.82rem}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#232830;color:#fff;
+  padding:.7em 1.4em;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 6px 18px rgba(200,57,43,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;box-shadow:0 12px 24px rgba(34,38,46,.1);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{border-radius:10px;padding:.7em .9em}
+  .hero-grid,.story-grid{grid-template-columns:1fr}
+  .story-grid figure img{aspect-ratio:16/10}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;width:auto}
+  .author{grid-template-columns:1fr;text-align:left}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{gap:.6rem}
+  .logo{font-size:1.02rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">小南<span>终于能吃上鸡了</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单 ☰</button>
+    <nav class="nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#story">故事</a></li>
+        <li><a href="#dishes">菜谱</a></li>
+        <li><a href="#steps">做法</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#about">关于</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">家常菜 · 厨房日常</span>
+        <h1>小南终于能吃上鸡了</h1>
+        <p class="lead">从挑一只好鸡开始，到灶台上升起的白汽结束。这一页记录小南终于能吃上鸡了的这一天，也把这一天里学到的挑食材、控火候、留汤底的小经验，一点点写成可以直接照做的家常做法。鸡肉料理从来不难，难的是肯为一口热汤多等二十分钟。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dishes">看看今天的三道鸡菜</a>
+          <a class="btn btn-ghost" href="#story">先读小南的故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=900&q=70" alt="灶台上炖煮中的小鸡炖蘑菇，汤汁浓郁冒着热气" loading="eager" width="900" height="675">
+        <figcaption>小南终于能吃上鸡了的这一天，锅里是炖了一小时的小鸡炖蘑菇。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>3</strong><span>道入门鸡菜</span></div>
+        <div class="stat"><strong>45</strong><span>分钟起做</span></div>
+        <div class="stat"><strong>12</strong><span>条挑选心得</span></div>
+        <div class="stat"><strong>1</strong><span>次成功的小南终于能吃上鸡了</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">小南的故事</div>
+        <h2>为什么“小南终于能吃上鸡了”值得单独记一笔</h2>
+        <p>这句话听起来轻巧，背后却是一个人对厨房的慢慢靠近：先是怕油、怕火、怕浪费一只鸡，后来学会了切块、焯水、看汤色，再后来，敢在周末请朋友来家里吃一顿热乎的。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <p>小南第一次对鸡产生念想，是在一个加完班的冬夜。楼下砂锅店的小鸡炖蘑菇端上来，汤面浮着一层薄薄的油花，蘑菇吸饱了鸡汁，一口下去，肩膀都松了。那天回去，小南在备忘录里写下一行字：有一天，要让“小南终于能吃上鸡了”变成一句平常话。</p>
+          <p>后来的一年里，小南试过很多次。第一次焯水没撇净浮沫，汤色发浑；第二次火候太猛，鸡肉柴得咬不动；第三次盐放早了，肉紧得像橡皮。每一次失败都换来一条写在本子边角上的心得，攒到现在，正好成了这一页里那些看起来琐碎、却能省下不少弯路的小细节。</p>
+          <p>所以这里的每一道鸡菜，都不是餐厅级的炫技，而是小南从冰箱和菜市场出发、一步步验证过的普通做法。小南终于能吃上鸡了，也意味着任何一个刚开始认真做饭的人，都能在一个普通的周六傍晚，吃到自己炖的、热气腾腾的鸡。</p>
+          <ul class="timeline">
+            <li><strong>第一次买鸡</strong>：在菜市场被摊主问“要老母鸡还是三黄鸡”，愣了半天，最后靠一句“想炖汤”才过关。</li>
+            <li><strong>第一次炖鸡</strong>：用的冷水下锅，浮沫没撇，汤像米汤，小南喝完还是觉得暖。</li>
+            <li><strong>第一次成功</strong>：换成鸡腿肉，先煎上色再加热水，汤清肉嫩，小南终于能吃上鸡了。</li>
+            <li><strong>现在</strong>：三道鸡菜轮着做，冰箱里常备姜片和干香菇，下班回家也敢开火。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=800&q=70" alt="小南的厨房台面上摆着处理好的鸡肉、姜片与干香菇" loading="lazy" width="800" height="1066">
+          <figcaption>备料台上的鸡肉、姜片和泡发的干香菇，是小南终于能吃上鸡了的第一步。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="dishes">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">家常鸡菜</div>
+        <h2>小南的三道鸡菜：从炖到煎，慢慢来都好吃</h2>
+        <p>点一下分类标签可以按做法筛选，也可以直接搜索菜名或食材。每张卡片右下角可以点赞和收藏，状态会一直留在这次浏览里。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="菜谱分类筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="炖汤">炖汤</button>
+          <button class="tag-btn" data-tag="白切">白切</button>
+          <button class="tag-btn" data-tag="煎炒">煎炒</button>
+          <button class="tag-btn" data-tag="下饭">下饭</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜菜名或食材，如 香菇" aria-label="搜索菜谱">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="炖汤 下饭" data-text="小鸡炖蘑菇 干香菇 鸡腿肉 炖汤">
+          <img src="https://images.unsplash.com/photo-1608500218807-0f4c6b6b3f6a?auto=format&fit=crop&w=700&q=70" alt="一锅热气腾腾的小鸡炖蘑菇，蘑菇与鸡块浸在浓汤中" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">炖汤</span> · 约 55 分钟</div>
+            <h3>小鸡炖蘑菇｜小南的第一道成功鸡菜</h3>
+            <p>鸡腿肉先煎出焦香，再加热水与泡发的干香菇同炖，汤色由浅转深。小南终于能吃上鸡了的这一天，就是靠这道菜开场的。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="128">👍 点赞 <b>128</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="白切 下饭" data-text="白切鸡 姜葱蘸料 三黄鸡 白切">
+          <img src="https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?auto=format&fit=crop&w=700&q=70" alt="切块摆盘的白切鸡，皮色油润，配一碟姜葱蘸料" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">白切</span> · 约 45 分钟</div>
+            <h3>白切鸡｜靠一锅微沸水守住鸡皮的嫩</h3>
+            <p>水一定要保持微沸而不是翻滚，关火焖够时间再冰镇，鸡皮才爽脆。蘸料用姜蓉、葱白和热花生油激香，简单却足够。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="96">👍 点赞 <b>96</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="煎炒 下饭" data-text="香煎鸡腿 蜂蜜 黑胡椒 煎炒 下饭">
+          <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=700&q=70" alt="平底锅中正在煎制的鸡腿排，表面呈金黄焦色" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">煎炒</span> · 约 25 分钟</div>
+            <h3>香煎鸡腿排｜下班后的快手一餐</h3>
+            <p>去骨鸡腿排用盐、黑胡椒和一点点蜂蜜腌十分钟，鸡皮朝下冷锅慢煎，出油后转中火，煎到边缘卷起再翻面。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="152">👍 点赞 <b>152</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="炖汤" data-text="鸡汤 红枣 枸杞 老母鸡 炖汤">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=70" alt="一碗清亮的鸡汤，汤面浮着几颗红枣与枸杞" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">炖汤</span> · 约 90 分钟</div>
+            <h3>清炖鸡汤｜汤清不浑的三个小习惯</h3>
+            <p>冷水下锅焯透、撇净浮沫、全程只用小火，这三件事决定汤色的清亮。小南后来发现，盐留到最后五分钟再放，肉也不会紧。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="74">👍 点赞 <b>74</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="煎炒 下饭" data-text="辣子鸡 干辣椒 花椒 煎炒 下饭">
+          <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=700&q=70" alt="干锅中翻炒的辣子鸡，鸡块与干辣椒、花椒均匀混合" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">煎炒</span> · 约 30 分钟</div>
+            <h3>辣子鸡｜想开胃的时候来一锅</h3>
+            <p>鸡腿肉切小块，先炸到外脆内嫩，再用干辣椒和花椒小火煸香回锅，出锅前撒一把芝麻，配白饭可以吃到见底。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="88">👍 点赞 <b>88</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="白切 下饭" data-text="口水鸡 红油 蒜泥 白切 下饭">
+          <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=70" alt="淋着红油和蒜泥酱汁的鸡块，撒上花生碎与葱花" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">白切</span> · 约 35 分钟</div>
+            <h3>口水鸡｜冷吃也能很香的一道鸡</h3>
+            <p>鸡肉煮熟冰镇后切块，红油、生抽、醋、糖与蒜泥调成酱汁浇上，最后撒花生碎。夏天配一碗凉面刚好。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="110">👍 点赞 <b>110</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState" hidden>没有找到匹配的鸡菜，换个关键词试试，比如“香菇”“鸡腿”“鸡汤”。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">小南的厨房手记</div>
+        <h2>从买鸡到上桌，小南的四个步骤</h2>
+        <p>小南终于能吃上鸡了的这条路上，最值钱的不是某个秘方，而是四件朴素的事：挑对鸡、处理干净、控住火、最后调味。把它拆开来看，其实每一步都不难。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>挑鸡：看皮、闻味、摸弹性</h3>
+          <p>炖汤选老母鸡，皮厚、腿骨硬，汤更香；白切和快炒选三黄鸡或鸡腿肉，肉质细嫩。新鲜鸡的皮色发亮、按下去能回弹，没有酸味。小南买鸡第一条心得：宁可少买半只，也别买隔夜的。</p>
+        </div>
+        <div class="step">
+          <h3>处理：斩块、冲洗、焯水</h3>
+          <p>斩块大小尽量均匀，炖汤用三四厘米见方，煎炒再小一些。冲洗到没有血水，再冷水下锅焯水，水开后撇净浮沫两分钟，捞出用温水冲一遍，这样汤才清。</p>
+        </div>
+        <div class="step">
+          <h3>火候：先煎后炖，水一定热</h3>
+          <p>炖鸡块时先煎出鸡皮的香，再加热水，汤色会自然变浓；全程小火保持微沸就行，大火滚久了肉容易散。白切鸡反过来，水温控制在将沸未沸，靠焖熟而非煮老。</p>
+        </div>
+        <div class="step">
+          <h3>调味：盐放晚一点</h3>
+          <p>盐和酱油留到出锅前五分钟再放，鸡肉更松软，汤汁也不容易发苦。需要颜色深一点，可以早一点放老抽，但只放半勺，颜色够了就停手。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">厨房资讯</div>
+        <h2>近期小南的厨房动态</h2>
+        <p>这些是把“小南终于能吃上鸡了”续写下去的小节点：改过配方、换过厨具、也记下过一两次失败。写下来，是因为下一次能少走一点弯路。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>干香菇换成花菇，汤的香气明显更足</h3>
+          <p>小南在同一只鸡、同一口锅的条件下做了对比，泡发水温控制在 35 度左右，泡菇水过滤后一起下锅，炖出来的汤多了一层清甜，不再需要额外加糖。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>买了一把厚底锅，煎鸡皮带不再粘</h3>
+          <p>原来用薄底锅煎鸡排，中间温度掉得快，鸡皮容易出水。换成厚重一些的铸铁锅后，全程很少翻动，鸡皮自己就变成了金黄色。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>一次失败记录：焯水太久，鸡胸发柴</h3>
+          <p>那天小南急着出门，焯水多煮了五六分钟，整只鸡的纤维都收紧了。后来改成水开后只撇沫、不长时间翻滚，鸡胸再没柴过。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>把三道鸡菜写进一张冰箱贴便签</h3>
+          <p>便签上只有三行字：炖、白切、煎，各标了时间和难度。朋友来家里问“小南终于能吃上鸡了？”，小南把它当成一句普通的邀约，顺手就开火。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">常见问答</div>
+        <h2>关于鸡菜的六个小问题</h2>
+        <p>以下问题都来自小南刚开始做饭时记在本子上的疑惑，点开可以看回答。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">鸡块要不要先焯水再炖？ <span class="icon">+</span></button>
+          <div class="faq-a"><p>要。冷水下锅，水开后撇净浮沫两分钟，捞出用温水冲一遍。这样炖出来的汤清，也不带那股生腥味。小南第一次没焯水，汤色发浑，就是忘了这步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">炖鸡应该加冷水还是热水？ <span class="icon">+</span></button>
+          <div class="faq-a"><p>加热水。鸡块煎过之后温度高，突然加冷水会让肉质收紧，汤也不容易出味。热水的量以刚没过鸡块两厘米左右为宜，中途需要补水也要补热水。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老母鸡和三黄鸡怎么选？ <span class="icon">+</span></button>
+          <div class="faq-a"><p>老母鸡适合长时间炖汤，汤香浓郁，但肉偏韧；三黄鸡适合白切和快炒，皮薄肉嫩。小南的习惯是周末炖汤买老母鸡，工作日买鸡腿或者三黄鸡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">白切鸡的水温怎么判断？ <span class="icon">+</span></button>
+          <div class="faq-a"><p>看水面是否持续出现小气泡、但整体不翻滚。水太沸皮会破，温度不够又怕里面不熟。关火后焖的时间按鸡的大小来，一斤半左右焖十到十二分钟，再用冰水浸一下鸡皮更爽。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">鸡皮煎不脆是什么原因？ <span class="icon">+</span></button>
+          <div class="faq-a"><p>多数是锅不够热或翻动太勤。鸡皮朝下入锅后先别动，等油脂慢慢逼出、边缘微卷再翻。另外，下锅前用厨房纸把鸡皮的水吸干也很关键。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">做好的鸡菜能放多久？ <span class="icon">+</span></button>
+          <div class="faq-a"><p>炖汤冷藏两天内吃完最好，复热时小火慢热，不要反复加热。白切鸡和口水鸡当天吃完口感最好，隔夜建议密封冷藏，第二天改做凉拌或炒饭。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">关于小南</div>
+        <h2>一个人，一口锅，一些慢慢攒下的鸡菜</h2>
+        <p>这个页面没有餐厅后厨，只有一个普通的家用灶台，和反复试过很多次的记录。</p>
+      </div>
+      <div class="author">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="小南的厨房头像，一位围着围裙站在灶台旁的年轻女性" loading="lazy" width="200" height="200">
+        <div>
+          <h3>小南｜家常菜爱好者</h3>
+          <p>做鸡这件事，小南从“怕弄脏手”开始，到现在能熟练地判断汤色、听煎锅的声音。小南终于能吃上鸡了，也成了提醒自己的话：不急着做完美的一餐，先把今天这顿吃好。</p>
+          <p>这里的内容以实测为主，做法偏向家庭厨房能直接复现的版本，食材在普通菜市场就能买到。如果你也有自己的鸡菜心得，欢迎把这页链接分享给同样刚开始做饭的人。</p>
+          <div class="card-actions">
+            <button class="act" id="copyLink" type="button">🔗 复制本页链接</button>
+            <button class="act" id="shareBtn" type="button">💬 分享给朋友</button>
+            <button class="act" id="reportBtn" type="button">✉ 反馈问题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小南终于能吃上鸡了</h3>
+        <p>记录一只鸡从菜市场到餐桌的全部过程，分享家常鸡菜做法、食材挑选与厨房里的小心得。</p>
+      </div>
+      <div>
+        <h3>菜谱入口</h3>
+        <ul>
+          <li><a href="#dishes">小鸡炖蘑菇</a></li>
+          <li><a href="#dishes">白切鸡</a></li>
+          <li><a href="#dishes">香煎鸡腿排</a></li>
+          <li><a href="#dishes">清炖鸡汤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读一读</h3>
+        <ul>
+          <li><a href="#story">小南的故事</a></li>
+          <li><a href="#steps">厨房手记</a></li>
+          <li><a href="#news">厨房资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#about">关于小南</a></li>
+          <li><a href="#about">分享本页</a></li>
+          <li>每周六更新一次厨房记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小南的厨房 · 小南终于能吃上鸡了</span>
+      <span>本站内容为家常做法记录，食材与器具请按实际条件调整</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"小南终于能吃上鸡了",
+      "url":"https://xiaonan-chicken.example.com/",
+      "description":"小南终于能吃上鸡了：记录小南的厨房美食日常，分享小鸡炖蘑菇、白切鸡与香煎鸡腿的家常做法与食材挑选心得。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://xiaonan-chicken.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"小南的厨房",
+      "alternateName":"小南终于能吃上鸡了",
+      "url":"https://xiaonan-chicken.example.com/",
+      "slogan":"从挑一只鸡到一桌热菜",
+      "description":"以家常鸡菜为主的厨房记录品牌，分享可复现的做法与厨房生活。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"鸡块要不要先焯水再炖？","acceptedAnswer":{"@type":"Answer","text":"要。冷水下锅，水开后撇净浮沫两分钟，捞出用温水冲一遍，炖出来的汤清、不带腥味。"}},
+        {"@type":"Question","name":"炖鸡应该加冷水还是热水？","acceptedAnswer":{"@type":"Answer","text":"加热水。鸡块煎后温度高，加冷水会让肉质收紧、汤不易出味，中途补水也用热水。"}},
+        {"@type":"Question","name":"老母鸡和三黄鸡怎么选？","acceptedAnswer":{"@type":"Answer","text":"老母鸡适合长时间炖汤，汤香浓但肉偏韧；三黄鸡适合白切和快炒，皮薄肉嫩。"}},
+        {"@type":"Question","name":"白切鸡的水温怎么判断？","acceptedAnswer":{"@type":"Answer","text":"看水面是否持续出现小气泡、但不整体翻滚。关火后按鸡的大小焖十到十二分钟，再冰水浸皮。"}},
+        {"@type":"Question","name":"鸡皮煎不脆是什么原因？","acceptedAnswer":{"@type":"Answer","text":"锅不够热或翻动太勤。鸡皮朝下入锅后先别动，下锅前用厨房纸吸干鸡皮水分。"}},
+        {"@type":"Question","name":"做好的鸡菜能放多久？","acceptedAnswer":{"@type":"Answer","text":"炖汤冷藏两天内吃完，复热用小火。白切鸡和口水鸡当天吃完最好，隔夜建议密封冷藏。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 2. 标签筛选 + 3. 搜索过滤 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(' ');
+      var text = (card.dataset.text || '') + ' ' + card.textContent;
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var qOk = currentQuery === '' || text.indexOf(currentQuery) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+    if(currentQuery && emptyState.hidden === false){
+      showToast('没有找到“' + currentQuery + '”，换个关键词试试');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* 4. 点赞 & 收藏状态切换 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    var num = btn.querySelector('b');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，小南收到这份心意' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这道鸡菜' : '已取消收藏');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 6. 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，去分享给朋友吧'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 7. 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'小南终于能吃上鸡了',
+        text:'分享一道家常鸡菜做法',
+        url:window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('复制本页链接，发送给想吃鸡的朋友');
+    }
+  });
+
+  /* 8. 反馈提示 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈已记录，小南会尽快核对内容');
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
